@@ -15,7 +15,7 @@ The command to send.
 
     netherrack.send("/say foo")
 
-##Events
+## Events
 
 ### 'console'
 Emitted whenever something is output to the console.
